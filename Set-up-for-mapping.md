@@ -1,3 +1,4 @@
+Fall 2022   
 Goal: To compare the current magnetic field near where the MSR will be to the previous mapping, and extend the region mapped.
 
 ### 2 regions of mapping:
