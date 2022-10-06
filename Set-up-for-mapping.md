@@ -1,0 +1,24 @@
+Goal: To compare the current magnetic field near where the MSR will be to the previous mapping, and extend the region mapped.
+
+### 2 regions of mapping:
+<u>On the MSR base</u>   
+- Two configurations with a plywood sheet bolted to the base as a floor to move the fluxgate stand   
+
+<u>On the top of the stairs leading into the blocks towards the beamline</u>   
+- Smaller board was used as a base on top of the stairs
+
+### Main equipment:
+* Aluminium profile stands + 3D printed fluxgate holder
+* Bartington fluxgate Mag690-FL1000 x 4
+* One for measurements, 3 placed around the area for background field stability monitoring
+* Plywood sheet + cardboard for reference grid and leveling
+* Custom DAQ box, 3 ADCMT 7351E digital multimeters, Bartington Magmeter-2
+* Laptop with LabVIEW program 
+
+### Data taking
+For each measurement, two sets of data were collected. 
+1) The position dependant fluxgate being moved   
+For this the fluxgate signal went through the Bartington Magmeter-2 to power the fluxgate as well as read out all the channels. This then output the signal for each of the three compoents which went through a ADCMT 7351E digital multimeter each and into a laptop to be recorded along with the absolute and offset positions through a LabVIEW program written by Takashi.
+
+2) The three static fluxgates montioring the magnetic field over time, placed at 3 corners of the MSR base.   
+These were attached to the custom DAQ box for power and data reading. This box was then connected by USB to the same laptop for saving the data.
