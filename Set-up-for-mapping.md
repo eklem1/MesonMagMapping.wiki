@@ -14,7 +14,8 @@ Goal: To compare the current magnetic field near where the MSR will be to the pr
 * One for measurements, 3 placed around the area for background field stability monitoring
 * Plywood sheet + cardboard for reference grid and leveling
 * Custom DAQ box, 3 ADCMT 7351E digital multimeters, Bartington Magmeter-2
-* Laptop with LabVIEW program 
+* Laptop with LabVIEW program (written by Takashi)
+* Laser leveler (borrowed from Tony Hessels)
 
 ### Data taking
 For each measurement, two sets of data were collected. 
